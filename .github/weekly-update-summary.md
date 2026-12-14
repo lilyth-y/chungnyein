@@ -1,0 +1,11 @@
+# 주간 프로그램 데이터 갱신 요약 (2026-12-14)
+
+- **경기도 청년 면접수당** (`gg-interview-allowance`): 2026년 2차(11월) 모집이 제2회 추경 확정으로 미운영됨을 반영해 `period`·`status(closed)`·`note`·출처를 갱신. 증거: https://youth.gg.go.kr/gg/intro/notice.do?articleNo=10454&mode=view , https://www.gg.go.kr/contents/contents.do?ciIdx=987029&menuId=265937
+- **경기도 청년 노동자 통장** (`gg-youth-worker-account`): 2026년 신규모집 미운영·기존 13·14기만 지속으로 `period`·`status(closed)`·`note`·출처 갱신. 증거: https://account.gfgf.kr/hpdsk/ntc/dtl.do?currentPageNo=1&mode=list&recordCountPerPage=10&searchBbsSeCd=01&searchOpnpYn=Y&seq=232 , https://www.gg.go.kr/contents/contents.do?ciIdx=987320&menuId=1534169
+- **중소기업 청년노동자 지원사업** (`gg-sme-youth-worker-support`): 2026년 9월 예정 신규 모집이 추경으로 미운영됨을 반영해 `period`·`status(closed)`·`note`·출처 갱신. 증거: https://www.gg.go.kr/contents/contents.do?ciIdx=1057&menuId=2737 , https://youth.jobaba.net/youth/bbs/B0000025/view.do?menuSn=200014&pageIndex=1&pstSn=134046
+- **청년 복지포인트** (`gg-youth-welfare-point`): 7월 모집 마감에 더해 추가 모집도 없음을 반영하고 `status`를 `closed`로 정리. 증거: https://www.gg.go.kr/contents/contents.do?ciIdx=1057&menuId=2737
+- **경기청년 맞춤형 채용지원 서비스** (`gg-customized-employment-support`): 2026년 2기(8.5~8.18) 모집·인원(50명) 공고를 반영해 `period`·`note`·출처 갱신. 증거: https://gjf.or.kr/main/pst/view.do?pst_id=notice_ap&pst_sn=202899
+- **경기청년 역량강화 기회지원** (`gg-youth-exam-fee-support`): 도 안내(5~12월)·제출서류·동일시험 연 3회 제한을 반영하고, 시·군별 조기마감·12.4 마감 가능성을 `note`에 명시. `status`를 `seasonal`로 조정. 증거: https://www.gg.go.kr/contents/contents.do?ciIdx=987323&menuId=1534171
+- **신규) 고용촉진장려금** (`employment-promotion-allowance`): 취약계층 채용 기업 인건비 지원(연 최대 720만 원 등) 상시 제도를 추가. 증거: https://www.gov.kr/portal/rcvfvrSvc/dtlEx/SD0000003857 , https://m.work24.go.kr/cm/c/f/1100/selecSystInfo.do?systClId=SC00000119&systId=SI00000370
+- **신규) 청년내일저축계좌** (`youth-tomorrow-savings-account`): 중위소득 50% 이하 일하는 청년 자산형성 지원을 추가(2026년 5월 모집 마감·차기 공고 대기). 증거: https://www.mohw.go.kr/menu.es?mid=a10708020400 , https://www.bokjiro.go.kr/ssis-tbu/cms/pc/news/news/1309724_1114.html
+- **신규) 경기도 청년기본소득** (`gg-youth-basic-income`): 24세 대상 분기 25만 원 지역화폐 지원을 추가(2026년 4분기 신청 마감). 증거: https://www.gg.go.kr/contents/contents.do?ciIdx=1037&menuId=2736 , https://youth.gg.go.kr/gg/intro/notice.do?articleNo=10501&mode=view
